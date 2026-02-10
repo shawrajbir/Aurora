@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "email": "user@aurora.com",
+    "password": "password123",
+    "name": "Demo User"
+  },
+  {
+    "email": "varuni.manhas2025@vitstudent.ac.in",
+    "password": "rajbir",
+    "name": "Rajbir Shaw",
+    "id": 1770705360117
+  },
+  {
+    "email": "rajbir.shaw2025@vitstudent.ac.in",
+    "password": "varuni",
+    "name": "Varuni Manhas",
+    "id": 1770705602067
+  },
+  {
+    "email": "shawrajbir78@gmail.com",
+    "password": "rajshaw",
+    "name": "Raj",
+    "id": 1770709659368
+  },
+  {
+    "email": "varunimanhas085@gmail.com",
+    "password": "varu",
+    "name": "Varu",
+    "id": 1770709857975
+  },
+  {
+    "email": "ravi.shaw@gmail.com",
+    "password": "ravi",
+    "name": "RAVI",
+    "id": 1770709893232
+  }
+]
